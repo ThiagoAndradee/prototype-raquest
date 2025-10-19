@@ -1,0 +1,8 @@
+Omnibus Client Name,Omnibus account number,ISIN,Payment date,BO - Client - Name,BO - Client - ID,BO - Client - account number,Requested Action,Current Status,Status since,Serial-Number,Tax Certficate Number if available
+Foreign Bank AT,1001,DE000BASF111,02.02.2027,Max Mustermann,2,1002,Correction,Received,03.03.2027,SN5M7XR2L,
+Foreign Bank AT,1001,DE000BASF111,02.02.2027,Max Mustermann,2,1002,Cancellation,Received,04.04.2027,SN1ZKQ3PA,
+Foreign Bank AT,1001,DE0005190003,03.03.2027,Max Musterfrau,3,1003,Original,Rejected,05.05.2027,SNB7LZWM2,
+Foreign Bank AT,1001,DE0005552004,04.04.2027,Maxime Mustermann,4,1004,Original,Accepted,06.06.2027,SN9X73QPK,
+Foreign Bank AT,1001,DE0007236101,05.05.2027,Maxime Musterfrau,5,1005,Original,Submitted,07.07.2027,SN0TK6YVN,
+Foreign Bank AT,1001,DE0007100000,06.06.2027,Muster Company,6,1006,Original,Authority-Rejected,08.08.2027,SNFD58LQX,
+Foreign Bank AT,1001,DE0007664039,07.07.2027,Muster GmbH,7,1007,Original,Authority-Accepted,09.09.2027,SN92WLP6D,
